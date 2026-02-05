@@ -1,0 +1,95 @@
+/* @import "tailwindcss";
+
+@theme {
+  --font-serif: "Playfair Display", serif;
+  --font-sans: "Inter", sans-serif;
+
+  --color-brand-red: #d9381e;
+  --color-brand-dark: #1a0505;
+  --color-brand-cream: #f9f5f1;
+  --color-brand-green: #4a6c45;
+
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+}
+/* 
+/* Custom Utilities for Glassmorphism */
+/* @layer utilities {
+  .glass-panel {
+    @apply bg-white/10 backdrop-blur-md border border-white/20;
+  }
+}  */
+/* 
+body {
+  background-color: var(--color-brand-cream);
+  color: var(--color-brand-dark);
+  font-family: var(--font-sans);
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: var(--font-serif);
+} */
+
+@import "tailwindcss";
+
+:root {
+  --foreground-rgb: 28, 25, 23; /* stone-900 */
+  --background-start-rgb: 255, 255, 255;
+  --background-end-rgb: 255, 255, 255;
+  --background: 240 100% 100%;
+  --foreground: 224 71% 4%;
+  --card: 145 44% 98%;
+  --card-foreground: 224 71% 4%;
+  --popover: 145 44% 98%;
+  --popover-foreground: 224 71% 4%;
+  --primary: 145 58% 55%;
+  --primary-foreground: 0 0% 100%;
+  --secondary: 145 25% 85%;
+  --secondary-foreground: 224 71% 4%;
+  --muted: 145 25% 85%;
+  --muted-foreground: 224 71% 25%;
+  --accent: 51 100% 50%;
+  --accent-foreground: 51 100% 10%;
+  --destructive: 0 84.2% 60.2%;
+  --destructive-foreground: 0 0% 98%;
+  --border: 145 25% 80%;
+  --input: 145 25% 88%;
+  --ring: 145 58% 55%;
+  --radius: 0.5rem;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  color: rgb(var(--foreground-rgb));
+  background: linear-gradient(
+      to bottom,
+      transparent,
+      rgb(var(--background-end-rgb))
+    )
+    rgb(var(--background-start-rgb));
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Optional: Custom Scrollbar for Webkit browsers (Chrome, Safari) */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f5f5f4; /* stone-100 */
+}
+
+::-webkit-scrollbar-thumb {
+  background: #d6d3d1; /* stone-300 */
+  border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #a8a29e; /* stone-400 */
+}

@@ -62,7 +62,7 @@ export default function Navbar() {
       >
         <div className="max-w-7xl mx-auto px-6 flex justify-between items-center">
           <div className="text-2xl font-serif font-bold text-stone-800 tracking-tight cursor-pointer">
-            Andreev <span className="text-red-600">&</span> Farm
+            OOO <span className="text-red-600">ИЛЬИН ДЕНЬ</span>
           </div>
 
           {/* Desktop Links */}

@@ -48,7 +48,7 @@ export default function ContactInfo() {
                 </div>
                 <div>
                   <h3 className="text-xl font-bold text-white">
-                    Harvest & Hearth
+                    ООО ИЛЬИН ДЕНЬ
                   </h3>
                   <div className="flex items-center gap-2 mt-2 text-stone-400">
                     <User size={16} />
@@ -67,7 +67,7 @@ export default function ContactInfo() {
                     <p className="text-xs text-stone-500 uppercase tracking-wide font-bold">
                       Телефон
                     </p>
-                    <p className="text-white font-medium">+7 (999) 999-9999</p>
+                    <p className="text-white font-medium">8 (937) 241-71-60</p>
                   </div>
                 </div>
 
@@ -79,9 +79,7 @@ export default function ContactInfo() {
                     <p className="text-xs text-stone-500 uppercase tracking-wide font-bold">
                       Email
                     </p>
-                    <p className="text-white font-medium">
-                      hello@harvesthearth.com
-                    </p>
+                    <p className="text-white font-medium">td.iden@yandex.ru</p>
                   </div>
                 </div>
               </div>

@@ -4,7 +4,7 @@ import { ImageResponse } from "next/og";
 export const runtime = "edge";
 
 // Image metadata
-export const alt = "Harvest & Hearth | Натуральные фермерские продукты";
+export const alt = "ООО ИЛЬИН ДЕНЬ | Натуральные фермерские продукты";
 export const size = {
   width: 1200,
   height: 630,
@@ -97,7 +97,7 @@ export default async function Image() {
             lineHeight: 1.4,
           }}
         >
-          Натуральные соусы и джемы ручной работы
+          Натуральные соусы и пасты ручной работы
         </div>
 
         {/* Badges Row */}

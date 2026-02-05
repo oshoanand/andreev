@@ -101,7 +101,7 @@ export default function Footer() {
           We use a <p> tag, ensuring it doesn't contain block elements like <div>.
         */}
         <p suppressHydrationWarning>
-          &copy; {new Date().getFullYear()} klinciti.ru. Все права защищены.
+          &copy; {new Date().getFullYear()} ООО ИЛЬИН ДЕНЬ | Все права защищены.
         </p>
       </div>
     </footer>

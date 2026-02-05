@@ -19,8 +19,8 @@ const playfair = Playfair_Display({
 export const metadata: Metadata = {
   metadataBase: new URL("https://andreev-one.vercel.app"), // Replace with your actual domain
   title: {
-    default: "Натуральные соусы и джемы | Harvest & Hearth",
-    template: "%s | Harvest & Hearth",
+    default: "Натуральные соусы и пасты | ООО ИЛЬИН ДЕНЬ",
+    template: "%s | ООО ИЛЬИН ДЕНЬ",
   },
   description:
     "Натуральные фермерские продукты ручной работы: томатные соусы, фруктовые джемы и варенье. 100% органика, без консервантов. С грядки прямо в банку.",
@@ -56,7 +56,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Harvest & Hearth | Натуральные продукты",
+    title: "ООО ИЛЬИН ДЕНЬ | Натуральные продукты",
     description:
       "Фермерские соусы и джемы. Ручная работа, натуральные ингредиенты.",
     // Next.js automatically uses the opengraph-image for Twitter if no twitter image is provided
@@ -83,9 +83,10 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="ru" className="scroll-smooth">
+    <html lang="ru" className="scroll-smooth" suppressHydrationWarning>
       <body
         className={`${inter.variable} ${playfair.variable} antialiased font-sans text-stone-900 bg-white selection:bg-red-100 selection:text-red-900`}
+        suppressHydrationWarning
       >
         {children}
       </body>

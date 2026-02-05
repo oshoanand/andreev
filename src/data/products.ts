@@ -68,7 +68,7 @@ import { ProductsData } from "@/types/product";
 // };
 
 export const PRODUCTS: ProductsData = {
-  savory: [
+  sauce: [
     {
       id: 1,
       name: "Бабушкина Маринара",
@@ -77,7 +77,7 @@ export const PRODUCTS: ProductsData = {
       color: "bg-red-50",
       accent: "text-red-600",
       btn: "bg-red-600 hover:bg-red-700",
-      img: "tomato",
+      img: "1",
     },
     {
       id: 2,
@@ -87,7 +87,7 @@ export const PRODUCTS: ProductsData = {
       color: "bg-orange-50",
       accent: "text-orange-600",
       btn: "bg-orange-600 hover:bg-orange-700",
-      img: "chili",
+      img: "2",
     },
     {
       id: 3,
@@ -97,10 +97,60 @@ export const PRODUCTS: ProductsData = {
       color: "bg-rose-50",
       accent: "text-rose-600",
       btn: "bg-rose-600 hover:bg-rose-700",
-      img: "garlic",
+      img: "3",
+    },
+    {
+      id: 4,
+      name: "Острая Аррабьята",
+      tagline: "Жгучий перец и печеный чеснок",
+      price: 14.5,
+      color: "bg-orange-50",
+      accent: "text-orange-600",
+      btn: "bg-orange-600 hover:bg-orange-700",
+      img: "4",
+    },
+    {
+      id: 5,
+      name: "Чесночная с Водкой",
+      tagline: "Нежная текстура и глубокий вкус",
+      price: 15.0,
+      color: "bg-rose-50",
+      accent: "text-rose-600",
+      btn: "bg-rose-600 hover:bg-rose-700",
+      img: "5",
     },
   ],
-  sweet: [
+  pasta: [
+    {
+      id: 1,
+      name: "Дикая Земляника",
+      tagline: "Собранная вручную альпийская ягода",
+      price: 11.99,
+      color: "bg-pink-50",
+      accent: "text-pink-600",
+      btn: "bg-pink-600 hover:bg-pink-700",
+      img: "1",
+    },
+    {
+      id: 2,
+      name: "Абрикос и Мед",
+      tagline: "Солнечные абрикосы и натуральный мед",
+      price: 13.5,
+      color: "bg-amber-50",
+      accent: "text-amber-600",
+      btn: "bg-amber-600 hover:bg-amber-700",
+      img: "2",
+    },
+    {
+      id: 3,
+      name: "Ежевика с Тимьяном",
+      tagline: "Идеальный баланс сладкого и пряного",
+      price: 12.5,
+      color: "bg-purple-50",
+      accent: "text-purple-600",
+      btn: "bg-purple-600 hover:bg-purple-700",
+      img: "3",
+    },
     {
       id: 4,
       name: "Дикая Земляника",
@@ -109,7 +159,7 @@ export const PRODUCTS: ProductsData = {
       color: "bg-pink-50",
       accent: "text-pink-600",
       btn: "bg-pink-600 hover:bg-pink-700",
-      img: "berry",
+      img: "4",
     },
     {
       id: 5,
@@ -119,7 +169,7 @@ export const PRODUCTS: ProductsData = {
       color: "bg-amber-50",
       accent: "text-amber-600",
       btn: "bg-amber-600 hover:bg-amber-700",
-      img: "apricot",
+      img: "5",
     },
     {
       id: 6,
@@ -129,7 +179,17 @@ export const PRODUCTS: ProductsData = {
       color: "bg-purple-50",
       accent: "text-purple-600",
       btn: "bg-purple-600 hover:bg-purple-700",
-      img: "blackberry",
+      img: "6",
+    },
+    {
+      id: 7,
+      name: "Ежевика с Тимьяном",
+      tagline: "Идеальный баланс сладкого и пряного",
+      price: 12.5,
+      color: "bg-purple-50",
+      accent: "text-purple-600",
+      btn: "bg-purple-600 hover:bg-purple-700",
+      img: "7",
     },
   ],
 };

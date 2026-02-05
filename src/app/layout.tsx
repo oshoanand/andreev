@@ -17,7 +17,7 @@ const playfair = Playfair_Display({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://harvest-hearth.com"), // Replace with your actual domain
+  metadataBase: new URL("https://andreev-one.vercel.app"), // Replace with your actual domain
   title: {
     default: "Натуральные соусы и джемы | Harvest & Hearth",
     template: "%s | Harvest & Hearth",
@@ -48,7 +48,7 @@ export const metadata: Metadata = {
     title: "Вкус настоящего лета | Harvest & Hearth ",
     description:
       "Премиальные соусы и джемы из свежайших ингредиентов. Откройте для себя вкус настоящей фермерской еды.",
-    url: "https://harvest-hearth.com",
+    url: "https://andreev-one.vercel.app",
     siteName: "Harvest & Hearth",
     // Next.js automatically detects app/opengraph-image.tsx and adds it here
     locale: "ru_RU",
